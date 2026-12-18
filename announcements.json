@@ -1,0 +1,16 @@
+A{
+  "messages": [
+    {
+      "timestamp": 1796078762000,
+      "title": "Προγραμματισμένη συντήρηση",
+      "messageGreek": "Θα θέλαμε να σας ενημερώσουμε ότι…",
+      "messageEnglish": "Please be advised that…"
+    },
+    {
+      "timestamp": 1794000000000,
+      "title": "Νέα κανάλια",
+      "messageGreek": "…",
+      "messageEnglish": "…"
+    }
+  ]
+}
