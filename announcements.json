@@ -1,10 +1,10 @@
 A{
   "messages": [
     {
-      "timestamp": 1796078762000,
+      "timestamp": 1797739817345,
       "title": "Προγραμματισμένη συντήρηση",
-      "messageGreek": "Θα θέλαμε να σας ενημερώσουμε ότι…",
-      "messageEnglish": "Please be advised that…"
+      "messageGreek": "Καλώς ήρθατε στη νέα μας εφαρμογή! Ελπίζουμε να σας αρέσει! Παρακαλούμε φροντίστε να παρακολουθήσετε το εκπαιδευτικό βίντεο, καθώς οι εντολές και ο τρόπος χειρισμού της εφαρμογής έχουν αλλάξει.",
+      "messageEnglish": "Welcome to our new app. We hope you like it Please make sure you follow the tuorial as the commands have changed."
     },
     {
       "timestamp": 1794000000000,
